@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+/* src/index.css or any imported CSS */
+@keyframes spinFloat {
+  0% {
+    transform: rotate(0deg) translateY(0);
+  }
+  50% {
+    transform: rotate(180deg) translateY(10px);
+  }
+  100% {
+    transform: rotate(360deg) translateY(0);
+  }
+}
+
+.animate-spin-float {
+  animation: spinFloat 5s linear infinite;
+}
